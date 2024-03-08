@@ -3,8 +3,9 @@ US AI Safety Institute Consortium
 
 # Public documents
 
-  * NIST USAISIC announcement: https://www.federalregister.gov/documents/2023/11/02/2023-24216/artificial-intelligence-safety-institute-consortium
-  * Workgroup overview: https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute/aisic-working-groups
+  * NIST Risk Management Framework (RMF) [Overview](https://www.nist.gov/itl/ai-risk-management-framework) [PDF](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf)
+  * NIST USAISIC [announcement](https://www.federalregister.gov/documents/2023/11/02/2023-24216/artificial-intelligence-safety-institute-consortium)
+  * NIST Workgroup [overview](https://www.nist.gov/artificial-intelligence/artificial-intelligence-safety-institute/aisic-working-groups)
 
 # Workgroups 
 

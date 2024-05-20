@@ -22,5 +22,5 @@ NIST hosted a workshop on November 17, 2023, to engage in a conversation about a
   * [NIST AI 100-5: A Plan for Global Engagement on AI Standards](https://airc.nist.gov/docs/NIST.AI.100-5.Global-Plan.ipd.pdf)
 A Plan for Global Engagement on AI Standards ( [NIST AI 100-5 ](https://airc.nist.gov/docs/NIST.AI.100-5.Global-Plan.ipd.pdf)) is designed to drive the worldwide development and implementation of AI-related consensus standards, cooperation and coordination, and information sharing. The publication is informed by priorities outlined in the NIST-developed [Plan for Federal Engagement in AI Standards and Related Tools](https://www.nist.gov/document/report-plan-federal-engagement-developing-technical-standards-and-related-tools) and is tied to the [National Standards Strategy for Critical and Emerging Technology](https://www.nist.gov/standardsgov/usg-nss). The draft publication suggests a broader range of multidisciplinary stakeholders from many countries participate in the standards development process.
 
-  * Our draft comments:
+  * Ideas for comments:
 

@@ -32,4 +32,9 @@ As the principal investigator for Leela AI in the AISIC, I'm pleased to provide 
 
    **AI automation in testing:** Advancing AI models and capabilities will necessitate rapid evaluation against previously tested threats. As multiple organizations develop models that require testing, third party evaluators may become overloaded and require in-house automation to keep up with demand. To increase trust in AI evaluation of models, we should add best-practice comments regarding AI model usage. For example, between lines 29 and 30 on page 10, an 8th item could be added: "8. Consider using a an AI model to help execute recommendations 1 through 7. As AI models advance, their ability to aid in red-teaming is expected to improve [https://openreview.net/forum?id=4KqkizXgXU]. The AI model used may be another instance of the model being tested, or may be a previously tested and verified model." And then also after line 6 on page 12 add: "e. Detail the success and weaknesses of AI-assisted testing to help evaluate AI capabilities in the area of software testing as well as document how deeply AI was able to explore this problem space."
 
-   **Threat modeling:** The document should leverage and reference threat modeling and analysis best practices and methodologies, as to a large extent this paper is an application of threat modeling to a new threat target.
+   **Threat modeling:** The document should leverage and reference threat modeling and analysis best practices and methodologies, as to a large extent this paper is an application of threat modeling to a new threat target. For example this reference [https://owasp.org/www-community/Threat_Modeling] contains this summary of what a thread model typically includes:
+     * Description of the subject to be modeled
+     * Assumptions that can be checked or challenged in the future as the threat landscape changes
+     * Potential threats to the system
+     * Actions that can be taken to mitigate each threat
+     * A way of validating the model and threats, and verification of success of actions taken

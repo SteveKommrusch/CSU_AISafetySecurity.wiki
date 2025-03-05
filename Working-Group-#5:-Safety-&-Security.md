@@ -7,17 +7,14 @@ Coordinate and develop guidelines related to managing the safety and security of
 
 # Proposals
 
-# NIST document open for public review until June 2nd
+# NIST document open for public review until March 15th, 2025
 
-   * [NIST SP 800-218A](https://csrc.nist.gov/pubs/sp/800/218/a/ipd)
-Secure Software Development Practices for Generative AI and Dual-Use Foundation Models ([NIST Special Publication (SP) 800-218A](https://csrc.nist.gov/pubs/sp/800/218/a/ipd)), is designed to be used alongside the SSDF ([SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final)). While the SSDF is broadly concerned with securing the software’s lines of code, the companion resource expands the SSDF to address a major concern with generative AI systems: They can be compromised with malicious training data that adversely affect the AI system’s performance.
+   * [NIST SP 800-1](https://www.nist.gov/news-events/news/2025/01/updated-guidelines-managing-misuse-risk-dual-use-foundation-models)
+Updated Guidelines for Managing Misuse Risk for Dual-Use Foundation Models: This document provides voluntary guidelines for improving the safety, security, and trustworthiness of dual-use foundation model (hereafter referred to as “foundation models”) consistent with the National AI Initiative Act, Executive Order 14110, and the October 24, 2024, Presidential National Security Memorandum on AI.v,1 5 Specifically, it focuses on managing the risk that such models will be deliberately misused to cause harm to public safety or national security. The ways that foundation models can be misused continue to evolve, but scenarios include using a model to facilitate the development of chemical, biological, radiological, or nuclear weapons; enable offensive cyber-attacks; and generate harmful or dangerous content, such as child sexual abuse material (CSAM) and non-consensual intimate imagery (NCII) of realindividuals. 
    * Ideas for comments:
-     1) Generally a good document draft and approach.
-     2) PW.2.1 (independent, qualified software design review for security requiremenents being met, and risks addressed) should be *High* priority, not Medium.  This is an absolutely fundamental activity for security requirements being met by the design, and to prioritize any gaps.  Based on hundreds of such reviews over a decade of experience in systems which conducted these reviews, it is almost guaranteed that such reviews will find otherwise undiscovered high and moderate severity security requirements gaps, so the reviews are essential to prevent these important gaps from remaining.  What good are security requirements and risk modeling if the systems are not reliably assessed to determine whether those critical requirements and risks are addressed?
-     3) Either this document or a future one should be expanded to include non-Generative AI (other types of AI) security.
-     4) PO 3.1 relates to using tools to help insure AI security; it doesn't mention AI itself directly and it should. As AI advances, getting usage history related to AI will help us deal with more capable and more advanced models. Clearly establishing expectations that AI should be used in evaluation of newer AI should be incorporated in the document.
 
-# NIST document open for public review until September 9th
+# NIST document open for public review until September 9th, 2024
+
    * [Managing Misuse Risk for Dual-Use Foundation Models](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd.pdf). From the Intro: "This document provides guidelines for improving the safety, security, and trustworthiness of
 dual-use foundation models (hereafter referred to as “foundation models”) consistent with the National AI Initiative Act and Executive Order 14110. Specifically, it focuses on managing the risk that such models will be deliberately misused to cause harm. The ways that foundation models can be misused continue to evolve, but they include the risks that models will facilitate the development of chemical, biological, radiological, or nuclear weapons; enable offensive cyber attacks; aid deception and obfuscation; and generate child sexual abuse material (CSAM) and non-consensual intimate imagery (NCII) of real individuals."
    * Response from Leela AI to be sent by Steve Kommrusch
@@ -38,3 +35,13 @@ As the principal investigator for Leela AI in the AISIC, I'm pleased to provide 
   * Potential threats to the system
   * Actions that can be taken to mitigate each threat
   * A way of validating the model and threats, and verification of success of actions taken
+
+# NIST document open for public review until June 2nd, 2024
+
+   * [NIST SP 800-218A](https://csrc.nist.gov/pubs/sp/800/218/a/ipd)
+Secure Software Development Practices for Generative AI and Dual-Use Foundation Models ([NIST Special Publication (SP) 800-218A](https://csrc.nist.gov/pubs/sp/800/218/a/ipd)), is designed to be used alongside the SSDF ([SP 800-218](https://csrc.nist.gov/pubs/sp/800/218/final)). While the SSDF is broadly concerned with securing the software’s lines of code, the companion resource expands the SSDF to address a major concern with generative AI systems: They can be compromised with malicious training data that adversely affect the AI system’s performance.
+   * Ideas for comments:
+     1) Generally a good document draft and approach.
+     2) PW.2.1 (independent, qualified software design review for security requiremenents being met, and risks addressed) should be *High* priority, not Medium.  This is an absolutely fundamental activity for security requirements being met by the design, and to prioritize any gaps.  Based on hundreds of such reviews over a decade of experience in systems which conducted these reviews, it is almost guaranteed that such reviews will find otherwise undiscovered high and moderate severity security requirements gaps, so the reviews are essential to prevent these important gaps from remaining.  What good are security requirements and risk modeling if the systems are not reliably assessed to determine whether those critical requirements and risks are addressed?
+     3) Either this document or a future one should be expanded to include non-Generative AI (other types of AI) security.
+     4) PO 3.1 relates to using tools to help insure AI security; it doesn't mention AI itself directly and it should. As AI advances, getting usage history related to AI will help us deal with more capable and more advanced models. Clearly establishing expectations that AI should be used in evaluation of newer AI should be incorporated in the document.
